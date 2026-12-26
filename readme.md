@@ -53,6 +53,10 @@ Once a transaction is COMMITTED or ABORTED, it cannot be reused.
 
 ### Examples
 
+Install module:
+
+    $ pip install git+https://github.com/xxx/imccdb.git
+
 Version/Snapshot example:
 
 ```python
