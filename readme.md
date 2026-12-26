@@ -99,7 +99,7 @@ Restore example
 
 ```python
 import asyncio
-from mvcc_json import JSONDatabase
+from imccdb import JSONDatabase
  
 async def main():
     db = JSONDatabase("database.json")
